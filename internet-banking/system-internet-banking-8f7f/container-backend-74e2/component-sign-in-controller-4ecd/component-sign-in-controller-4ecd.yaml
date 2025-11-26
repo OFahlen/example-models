@@ -1,0 +1,8 @@
+component:
+  id: 4ecda01b-dcf2-4c6f-8e68-dc98af2a2617
+  parentId: 74e2390e-a9af-424e-9242-5d850a420056
+  label: Sign-In Controller
+  role: Spring Controller
+  description: |-
+    API endpoint controller for
+    customer sign in.

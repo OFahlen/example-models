@@ -1,0 +1,88 @@
+componentDiagram:
+  scope: Backend
+  systems:
+    - ""
+  containers:
+    - Database
+    - UI
+  components:
+    - Account Summary Controller
+    - Core Banking Adapter
+    - Security
+    - Sign-In Controller
+  persons:
+    - ""
+  externals:
+    - Core Banking
+  relationships:
+    0:
+      label: |-
+        request list of
+        accounts from
+      from:
+        component: Account Summary Controller
+      to:
+        component: Core Banking Adapter
+    1:
+      label: validate token using
+      from:
+        component: Account Summary Controller
+      to:
+        component: Security
+    2:
+      label: makes API calls to
+      from:
+        component: Core Banking Adapter
+      to:
+        external: Core Banking
+    3:
+      label: |-
+        reads from
+        and writes to
+      from:
+        component: Security
+      to:
+        container: Database
+    4:
+      label: validates credentials using
+      from:
+        component: Sign-In Controller
+      to:
+        component: Security
+    5:
+      label: list accounts from
+      from:
+        container: UI
+      to:
+        component: Account Summary Controller
+    6:
+      label: |-
+        sends sign-in
+        request to
+      from:
+        container: UI
+      to:
+        component: Sign-In Controller
+coordinates:
+  systems:
+    "": 0,0,0,0
+  containers:
+    Database: 720,-60,284,136
+    UI: 272,-636,284,156
+  components:
+    Account Summary Controller: -97,-321,284,164
+    Core Banking Adapter: -390,-64,284,136
+    Security: 276,-56,284,136
+    Sign-In Controller: 274,-293,284,136
+  persons:
+    "": 0,0,0,0
+  externals:
+    Core Banking: -880,-87,284,176
+  relationships:
+    0: -97,-239 -248,-239 -248,-64
+    1: 48,-157 48,12 276,12
+    2: -390,4 -596,4
+    3: 560,10 720,10
+    4: 417,-157 417,-56
+    5: 272,-558 45,-558 45,-321
+    6: 415,-480 415,-293

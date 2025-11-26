@@ -1,0 +1,6 @@
+component:
+  id: 35dc87ef-13b1-4bbe-8486-b10a131a90dd
+  parentId: 74e2390e-a9af-424e-9242-5d850a420056
+  label: Account Summary Controller
+  role: Spring Controller
+  description: API endpoint controller for bank accounts summary information.

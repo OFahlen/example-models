@@ -1,0 +1,7 @@
+container:
+  id: a65cfbc0-bd23-4727-975f-9709ec15b91b
+  parentId: 8f7f4df8-2dd3-48a6-aa63-c6301776076d
+  label: UI
+  role: Angular
+  description: Single page app that provides Internet banking functionality to
+    customer via their web browser.

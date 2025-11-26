@@ -1,0 +1,6 @@
+component:
+  id: cdd5e8fb-d0f2-40b5-9477-13b9aeac5ba4
+  parentId: 74e2390e-a9af-424e-9242-5d850a420056
+  label: Core Banking Adapter
+  role: Spring Bean
+  description: A Java wrapper around the API providing the core banking system.

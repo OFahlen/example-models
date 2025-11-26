@@ -1,0 +1,6 @@
+container:
+  id: 74e2390e-a9af-424e-9242-5d850a420056
+  parentId: 8f7f4df8-2dd3-48a6-aa63-c6301776076d
+  label: Backend
+  role: Java Spring Boot
+  description: Provides Internet banking functionality via an API.

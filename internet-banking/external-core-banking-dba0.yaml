@@ -1,0 +1,9 @@
+external:
+  id: dba0f2d0-6dce-4080-b008-e3b104919891
+  label: Core Banking
+  role: external system
+  description: >-
+    Handles core banking functions including customer information, bank accounts
+    management
+
+    and transactions

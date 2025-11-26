@@ -1,0 +1,8 @@
+container:
+  id: 746c1882-c1e0-4f1d-a09a-ea5b6f6b2f85
+  parentId: 8f7f4df8-2dd3-48a6-aa63-c6301776076d
+  label: Database
+  role: MySQL
+  description: |-
+    User accounts information
+    and access logs.

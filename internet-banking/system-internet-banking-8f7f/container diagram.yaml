@@ -1,0 +1,81 @@
+containerDiagram:
+  scope: Internet Banking
+  systems:
+    - ""
+  containers:
+    - Backend
+    - Database
+    - Static Content
+    - UI
+  persons:
+    - Banking Customer
+  externals:
+    - Core Banking
+  relationships:
+    0:
+      label: |-
+        makes API calls to
+        [XML/HTTPS]
+      from:
+        container: Backend
+      to:
+        external: Core Banking
+    1:
+      label: |-
+        reads from and writes to
+        [MySQL/TLS]
+      from:
+        container: Backend
+      to:
+        container: Database
+    2:
+      label: |-
+        loads the
+        UI from
+      from:
+        person: Banking Customer
+      to:
+        container: Static Content
+    3:
+      label: |-
+        view accounts and
+        makes payments using
+      from:
+        person: Banking Customer
+      to:
+        container: UI
+    4:
+      label: |-
+        delivers
+        [HTTPS]
+      from:
+        container: Static Content
+      to:
+        container: UI
+    5:
+      label: |-
+        makes API calls to
+        [JSON/HTTPS]
+      from:
+        container: UI
+      to:
+        container: Backend
+coordinates:
+  systems:
+    "": 0,0,0,0
+  containers:
+    Backend: -11,221,284,136
+    Database: -542,212,284,136
+    Static Content: -537,-24,284,116
+    UI: -13,-39,284,156
+  persons:
+    Banking Customer: -5,-342,284,136
+  externals:
+    Core Banking: -4,540,284,176
+  relationships:
+    0: 135,357 135,540
+    1: -11,285 -258,285
+    2: -5,-274 -395,-274 -395,-24
+    3: 133,-206 133,-39
+    4: -253,34 -13,34
+    5: 130,117 130,221

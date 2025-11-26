@@ -1,0 +1,9 @@
+system:
+  id: 8f7f4df8-2dd3-48a6-aa63-c6301776076d
+  label: Internet Banking
+  role: software system
+  description: >-
+    Allows customers to view information about their bank accounts and make
+    payments
+
+    via the web

@@ -1,0 +1,35 @@
+systemContextDiagram:
+  scope: Internet Banking
+  systems:
+    - ""
+  persons:
+    - Banking Customer
+  externals:
+    - Core Banking
+  relationships:
+    0:
+      label: |-
+        view accounts and
+        makes payments using
+      from:
+        person: Banking Customer
+      to:
+        system: Internet Banking
+    1:
+      label: |-
+        get account information from
+        and makes payments using
+      from:
+        system: Internet Banking
+      to:
+        external: Core Banking
+coordinates:
+  systems:
+    Internet Banking: 15,22,284,176
+  persons:
+    Banking Customer: 20,-265,284,136
+  externals:
+    Core Banking: 13,342,284,176
+  relationships:
+    0: 160,-129 160,22
+    1: 156,198 156,342

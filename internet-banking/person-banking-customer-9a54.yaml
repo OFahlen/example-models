@@ -1,0 +1,5 @@
+person:
+  id: 9a54cded-0a67-4c72-99ee-becff170376b
+  label: Banking Customer
+  role: person
+  description: A customer of the bank with a personal bank account
